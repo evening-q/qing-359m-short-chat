@@ -1,0 +1,4 @@
+# 情 · 359M 短对话模型 v0.1 — minimal inference dependencies
+torch>=2.2
+tokenizers>=0.15
+numpy>=1.24

@@ -1,0 +1,6 @@
+情 · 359M 短对话模型 v0.1 (Research Preview)
+Copyright (c) 2026 the emo160 project (情 · emo160)
+
+Package code/docs: Apache-2.0 (see LICENSE). Model weights mt_v3_release.pt: non-commercial research licence only (see LICENSE-WEIGHTS.md); commercial use requires prior written permission. Contact: 3176721439@qq.com.
+
+This is a short-dialogue SFT research preview. It is NOT an open-chat model, NOT the Chinese Emotion Encoder, and NOT a validated emotion organ or companion.
